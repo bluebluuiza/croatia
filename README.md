@@ -1,4 +1,4 @@
-# example
+# Goca
 
 didactic (yes, it's the funky stuff) is a system for deploying Java applications to end-user
 computers, as well as keeping those applications up to date.
